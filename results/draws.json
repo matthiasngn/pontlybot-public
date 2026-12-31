@@ -1,0 +1,106 @@
+{
+ "matches_train": 12782,
+ "matches_test": 12459,
+ "goals_per_match": {
+  "premier-league": 2.73,
+  "la-liga": 2.75,
+  "serie-a": 2.71,
+  "bundesliga": 2.93,
+  "ligue-1": 2.56
+ },
+ "home_share_of_wins": {
+  "train": 0.609,
+  "test": 0.576
+ },
+ "draws_observed_test": 0.2525,
+ "draws_model_test": 0.2288,
+ "draws_corrected_test": 0.2471,
+ "odds_factor": 1.107,
+ "logloss_test": {
+  "constant": 0.5651,
+  "model": 0.56215,
+  "corrected": 0.56066
+ },
+ "bins": [
+  {
+   "split": 0.203,
+   "n": 1246,
+   "observed": 0.2103,
+   "ci95": 0.0226,
+   "model": 0.2139,
+   "corrected": 0.2314
+  },
+  {
+   "split": 0.344,
+   "n": 1246,
+   "observed": 0.256,
+   "ci95": 0.0242,
+   "model": 0.2467,
+   "corrected": 0.2661
+  },
+  {
+   "split": 0.449,
+   "n": 1246,
+   "observed": 0.2753,
+   "ci95": 0.0248,
+   "model": 0.2553,
+   "corrected": 0.2751
+  },
+  {
+   "split": 0.529,
+   "n": 1246,
+   "observed": 0.2809,
+   "ci95": 0.025,
+   "model": 0.256,
+   "corrected": 0.2759
+  },
+  {
+   "split": 0.597,
+   "n": 1246,
+   "observed": 0.2961,
+   "ci95": 0.0254,
+   "model": 0.2529,
+   "corrected": 0.2726
+  },
+  {
+   "split": 0.66,
+   "n": 1246,
+   "observed": 0.2937,
+   "ci95": 0.0253,
+   "model": 0.2462,
+   "corrected": 0.2656
+  },
+  {
+   "split": 0.719,
+   "n": 1246,
+   "observed": 0.2881,
+   "ci95": 0.0251,
+   "model": 0.2363,
+   "corrected": 0.2552
+  },
+  {
+   "split": 0.781,
+   "n": 1246,
+   "observed": 0.256,
+   "ci95": 0.0242,
+   "model": 0.2215,
+   "corrected": 0.2396
+  },
+  {
+   "split": 0.845,
+   "n": 1246,
+   "observed": 0.2055,
+   "ci95": 0.0224,
+   "model": 0.1997,
+   "corrected": 0.2165
+  },
+  {
+   "split": 0.918,
+   "n": 1246,
+   "observed": 0.1629,
+   "ci95": 0.0205,
+   "model": 0.1592,
+   "corrected": 0.1733
+  }
+ ]
+}
