@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+
+# match results, downloaded by experiments/draws.py
+data/
+
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
