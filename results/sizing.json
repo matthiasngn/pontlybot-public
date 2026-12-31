@@ -1,0 +1,83 @@
+{
+ "liquidity": 100.0,
+ "one_bet": [
+  {
+   "wealth_over_b": 0.5,
+   "price": 0.4,
+   "belief": 0.5,
+   "textbook": 8.33,
+   "with_impact": 5.69,
+   "small_edge_formula": 5.56,
+   "textbook_growth_over_best": 0.81
+  },
+  {
+   "wealth_over_b": 1.0,
+   "price": 0.4,
+   "belief": 0.5,
+   "textbook": 16.67,
+   "with_impact": 8.66,
+   "small_edge_formula": 8.33,
+   "textbook_growth_over_best": 0.3
+  },
+  {
+   "wealth_over_b": 1.3,
+   "price": 0.4,
+   "belief": 0.5,
+   "textbook": 21.67,
+   "with_impact": 9.85,
+   "small_edge_formula": 9.42,
+   "textbook_growth_over_best": -0.13
+  },
+  {
+   "wealth_over_b": 2.0,
+   "price": 0.4,
+   "belief": 0.5,
+   "textbook": 33.33,
+   "with_impact": 11.73,
+   "small_edge_formula": 11.11,
+   "textbook_growth_over_best": -1.42
+  }
+ ],
+ "season": {
+  "textbook Kelly": {
+   "exact beliefs": {
+    "median": 107,
+    "one in twenty below": 8
+   },
+   "noisy beliefs": {
+    "median": 39,
+    "one in twenty below": 1
+   }
+  },
+  "half of textbook Kelly": {
+   "exact beliefs": {
+    "median": 338,
+    "one in twenty below": 94
+   },
+   "noisy beliefs": {
+    "median": 214,
+    "one in twenty below": 37
+   }
+  },
+  "Kelly with impact": {
+   "exact beliefs": {
+    "median": 622,
+    "one in twenty below": 163
+   },
+   "noisy beliefs": {
+    "median": 456,
+    "one in twenty below": 14
+   }
+  },
+  "half Kelly with impact": {
+   "exact beliefs": {
+    "median": 402,
+    "one in twenty below": 176
+   },
+   "noisy beliefs": {
+    "median": 371,
+    "one in twenty below": 119
+   }
+  }
+ }
+}
