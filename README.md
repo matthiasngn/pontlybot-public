@@ -4,7 +4,7 @@
 
 A trading bot for prediction markets run by an automated market maker, Hanson's logarithmic market scoring rule (LMSR). It estimates a fair probability for each outcome, sizes its orders with the Kelly criterion while counting how far they move the price, and limits what one market can cost.
 
-The bot has traded since 10 December 2026 on a play-money exchange run by students of my school. This repository holds its pricing, sizing and risk code, rewritten as a small package, with two experiments that test them. The connector to the exchange and the live settings are left out, because the exchange is open to students only.
+The bot has traded since 10 December 2026 on a play-money exchange run by students of my school. This repository holds its pricing, sizing and risk code, rewritten as a small package, with two experiments that test them. The connector to the exchange and my opinions on its markets are left out, because the exchange is open to students only.
 
 ![Growth rate of textbook Kelly against W/b, and median wealth of simulated traders](docs/img/sizing.png)
 
@@ -12,7 +12,7 @@ The bot has traded since 10 December 2026 on a play-money exchange run by studen
 
 ## Results
 
-- Against a maker of liquidity $b$, a trader with wealth $W$ and a small edge should stake the textbook Kelly amount divided by $1 + W/b$. On its first day the bot had 137 credits and $b = 100$, so textbook Kelly would have staked more than twice too much.
+- Against a maker of liquidity $b$, a trader with wealth $W$ and a small edge should stake the textbook Kelly amount divided by $1 + W/b$. On its first day the bot had 136 credits and $b = 100$, so textbook Kelly would have staked more than twice too much.
 - For small edges, the growth rate of textbook Kelly is $1 - (W/b)^2$ times the best one, so it falls to zero when the wealth reaches $b$. In simulation, a trader who starts with 50 credits and knows the true probability of every bet has 107 after 300 bets. With the impact in the formula he has 622.
 - Half Kelly protects against wrong beliefs. When they are off by about 7 points, the unluckiest 5% of full Kelly traders finish below 14 credits, and those of half Kelly below 119.
 - On 12,459 football matches played since 2019, the draw model gives 22.9% of draws and 25.3% were seen. One factor fitted on earlier seasons brings it to 24.7%.
