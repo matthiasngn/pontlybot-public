@@ -100,7 +100,7 @@ python -m experiments.sizing     # figure and table on stakes
 python -m experiments.draws      # downloads 80 seasons of results, then the draw model
 ```
 
-The simulations use a fixed seed, and the match results are read at a fixed version of the dataset, so a rerun gives the same numbers. They are saved in `results/`.
+The simulations use a fixed seed, and the match results are read at a fixed version of the dataset, so a rerun gives the same numbers. They are saved in `results/`. `make` runs the tests and both experiments in one go.
 
 ```text
 trader/
