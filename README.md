@@ -1,10 +1,10 @@
-# lmsr-trader
+# pontlybot (public version)
 
-[![tests](https://github.com/matthiasngn/lmsr-trader/actions/workflows/tests.yml/badge.svg)](https://github.com/matthiasngn/lmsr-trader/actions/workflows/tests.yml)
+[![tests](https://github.com/matthiasngn/pontlybot-public/actions/workflows/tests.yml/badge.svg)](https://github.com/matthiasngn/pontlybot-public/actions/workflows/tests.yml)
 
-A trading bot for prediction markets run by an automated market maker, Hanson's logarithmic market scoring rule (LMSR). It estimates a fair probability for each outcome, sizes its orders with the Kelly criterion while counting how far they move the price, and limits what one market can cost.
+pontlybot trades on prediction markets run by an automated market maker, Hanson's logarithmic market scoring rule (LMSR). It estimates a fair probability for each outcome, sizes its orders with the Kelly criterion while counting how far they move the price, and limits what one market can cost.
 
-The bot has traded since 10 December 2026 on a play-money exchange run by students of my school. This repository holds its pricing, sizing and risk code, rewritten as a small package, with two experiments that test them. The connector to the exchange and my opinions on its markets are left out, because the exchange is open to students only.
+The bot has traded since 10 December 2026 on a play-money exchange run by students of my school. By the end of the month its account had gone from 136 to 330 credits ([live record](#live-record)). This repository holds its pricing, sizing and risk code, rewritten as a small package, with two experiments that test them. The connector to the exchange and my opinions on its markets are left out, because the exchange is open to students only.
 
 ![Growth rate of textbook Kelly against W/b, and median wealth of simulated traders](docs/img/sizing.png)
 
@@ -66,11 +66,22 @@ The five big European leagues, with nothing fitted after 2019. The shape is righ
 
 ## Live record
 
-Between 10 and 31 December 2026 the account went from 136 to 330 credits. This says little about the models. Most of the gain comes from my own opinions, which the bot sized and timed, and a few orders were placed by hand. The match models had sent three orders by then, and only seventeen markets had been resolved.
+Between 10 and 31 December 2026 the account went from 136 to 330 credits and the bot sent 107 orders. Each order is scored against the outcome if the market has been resolved, and against the price six hours later otherwise. A sale gains when the bet is worth less afterwards.
+
+| Orders | Number | Credits traded | Gain |
+|---|---|---|---|
+| on my own opinions | 58 | 620 | +179 |
+| from the rugby model | 3 | 58 | +1 |
+| sales that fund another bet | 31 | 345 | −50 |
+| other rules | 15 | 135 | +4 |
+
+The gain comes from my own opinions, which the bot sized and timed. It says little about the match models: the rugby one sent three orders and the football one none. The bets sold to fund others were worth 50 credits more later, a cost to set against what the others earned. These sales and the other rules belong to the live bot and are not in this repository.
+
+The table does not add up to the 194 credits gained. It leaves out the bets already held on 10 December, a few orders placed by hand, and what happened after six hours in the markets still open.
 
 ## What this does not show
 
-- The simulations take the edge as given. Seventeen resolved markets cannot tell whether my probabilities beat those of the other traders.
+- The simulations take the edge as given. Seventeen markets had been resolved by 31 December, too few to tell whether my probabilities beat those of the other traders.
 - The formulas hold for an LMSR maker. On an order book, the impact depends on the depth of the book.
 - The data on past matches has no odds, so the split comes from Elo ratings. Home teams won 61% of the decisive matches before 2019 and 58% since, which is why the observed draws peak to the right of the model.
 - The rugby model has not been tested on real matches.
@@ -80,8 +91,8 @@ Between 10 and 31 December 2026 the account went from 136 to 330 credits. This s
 Python 3.10 or later.
 
 ```bash
-git clone https://github.com/matthiasngn/lmsr-trader.git
-cd lmsr-trader
+git clone https://github.com/matthiasngn/pontlybot-public.git
+cd pontlybot-public
 pip install -r requirements.txt
 
 python -m pytest                 # closed forms, first-order conditions, limits on random markets
